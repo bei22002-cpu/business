@@ -597,3 +597,19 @@ a {
 		grid-template-columns: 1fr;
 	}
 }
+
+/* Phones: keep everything inside the screen */
+.lead-form input.visually-hidden {
+	width: 1px;
+	padding: 0;
+	border: 0;
+}
+
+.contact-section > *,
+.lead-form > * {
+	min-width: 0;
+}
+
+.contact-card a:not(.button) {
+	overflow-wrap: anywhere;
+}
