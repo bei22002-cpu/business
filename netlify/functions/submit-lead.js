@@ -1,3 +1,4 @@
+// Copyright (c) 2026 John Beimfohr. All rights reserved.
 const nodemailer = require("nodemailer");
 
 // Configure your email settings via environment variables
