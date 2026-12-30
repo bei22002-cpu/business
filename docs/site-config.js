@@ -1,3 +1,4 @@
+// Copyright (c) 2026 John Beimfohr. All rights reserved.
 window.NORTHSTAR_SITE_CONFIG = {
 	leadEndpoint: "/.netlify/functions/submit-lead",
 	leadMethod: "POST",

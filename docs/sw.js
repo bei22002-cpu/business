@@ -1,3 +1,4 @@
+// Copyright (c) 2026 John Beimfohr. All rights reserved.
 // Offline support for /business/ only. Other sites share this web address, so this file
 // uses its own cache name and never reads or clears a cache that belongs to another site.
 const BASE = new URL('./', self.location).pathname;
